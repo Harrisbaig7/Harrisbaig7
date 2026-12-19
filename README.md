@@ -64,9 +64,9 @@ I build modern software for real business workflows, from customer-facing applic
 
 ## 🏢 NUSTFORGE
 
-<a href="https://www.nustforge.com">
-  <img src="./assets/og.png" alt="NUSTFORGE" width="100%" />
-</a>
+<p align="center">
+  <img src="https://www.nustforge.com/api/og?v=github-org" alt="NUSTFORGE — websites, apps, SaaS, AI tools, automation, and cloud systems" width="100%" />
+</p>
 
 **NUSTFORGE** is my software engineering studio focused on building modern websites, SaaS platforms, business applications, AI solutions, and custom digital systems.
 
