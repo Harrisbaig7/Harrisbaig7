@@ -1,18 +1,15 @@
-<h1 align="center">
-  Hi 👋, I'm Muhammad Harris Baig
-</h1>
+<h1 align="center">Hi 👋, I'm Muhammad Harris Baig</h1>
 
 <h3 align="center">
-  Full Stack & AI Engineer • Founder of NUSTFORGE • SaaS & Business Software Builder
+  Full Stack &amp; AI Engineer • Founder of NUSTFORGE • SaaS &amp; Business Software Builder
 </h3>
 
 <p align="center">
-  I build production-ready SaaS platforms, business applications, dashboards,
-  booking systems, e-commerce solutions, AI-powered applications, and automation systems.
+  I build SaaS platforms, enterprise business applications, booking systems, e-commerce solutions, AI-powered applications and automation tools.
 </p>
 
 <p align="center">
-  React • Next.js • TypeScript • Node.js • Laravel • PostgreSQL • AWS • AI & Automation
+  <strong>React • Next.js • TypeScript • Node.js • Laravel • PostgreSQL • AWS • AI &amp; Automation</strong>
 </p>
 
 <p align="center">
@@ -23,287 +20,457 @@
   <a href="https://www.nustforge.com">NUSTFORGE</a> •
   <a href="https://harris-baig-portfolio.vercel.app/">Portfolio</a> •
   <a href="https://www.linkedin.com/in/harrisbaig7/">LinkedIn</a> •
-  <a href="https://github.com/Harrisbaig7">GitHub</a>
+  <a href="https://github.com/Harrisbaig7">GitHub</a> •
+  <a href="mailto:baigharris77@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <a href="#work">Featured Projects</a> •
+  <a href="#studio">Studio</a> •
+  <a href="#guide">Open Source</a> •
+  <a href="#skills">Technical Expertise</a> •
+  <a href="#activity">GitHub Activity</a> •
+  <a href="#connect">Contact</a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack & AI Engineer** with 3+ years of experience designing and delivering production-ready software for UK-based and international clients.
+I'm a **Full-Stack & AI Engineer** with **5+ years of experience** designing, developing and deploying software for UK-based and international clients.
 
-I work across the full software development lifecycle — from **UI/UX implementation and backend architecture to database design, API integrations, cloud infrastructure, testing, and production deployment**.
+My work spans the complete software development lifecycle, from understanding business requirements and designing user experiences to backend architecture, database engineering, API integrations, testing and production deployment.
 
-My focus is building reliable software around real business requirements, with an emphasis on **clean architecture, scalable systems, polished user experiences, and maintainable code**.
+I build software that supports real business operations, with particular experience in transportation, procurement, appointment management, e-commerce and business automation.
 
-* 🚀 Founder of [NUSTFORGE](https://www.nustforge.com)
-* 💻 Full Stack & AI Engineer focused on modern web and business software
-* 🏗️ Experienced in SaaS, multi-role applications, dashboards, and operational platforms
-* ☁️ Hands-on experience with AWS, Vercel, Docker, CI/CD, and production deployments
-* 🤖 Building AI-powered applications, integrations, and business automation workflows
-* 🌍 Working with UK-based and international clients across global markets
+- 🚀 **Founder of [NUSTFORGE](https://www.nustforge.com)** — my software engineering studio.
+- 💻 **Full-Stack & AI Engineer** specialising in modern web technologies and business applications.
+- 🏗️ Experienced in SaaS platforms, multi-role applications, dashboards and operational systems.
+- ☁️ Hands-on experience with AWS, Vercel, Docker, CI/CD and production infrastructure.
+- 🤖 Developing AI-powered applications, intelligent integrations and business automation workflows.
+- 🌍 Collaborating with UK-based and international clients across global markets.
+- 🤝 Working with development teams on commercial software platforms and ongoing product development.
 
----
-
-## ⚡ What I Build
-
-I build modern software for real business workflows, from customer-facing applications to internal business platforms.
-
-* 🚀 SaaS & business applications
-* 📊 Dashboards & admin panels
-* 📅 Booking & appointment systems
-* 🛒 E-commerce & payment workflows
-* 🔐 Authentication & role-based applications
-* 🔌 APIs & third-party integrations
-* 🤖 AI-powered applications & automation
-* 📱 Web & mobile applications
-* ☁️ Cloud-based software & deployments
-* 🌐 Business websites & digital platforms
+I prioritise clean architecture, maintainable code, accessibility, performance and intuitive user experiences.
 
 ---
 
-## 🏢 NUSTFORGE
-
-<p align="center">
-  <img src="https://www.nustforge.com/api/og?v=github-org" alt="NUSTFORGE — websites, apps, SaaS, AI tools, automation, and cloud systems" width="100%" />
-</p>
-
-**NUSTFORGE** is my software engineering studio focused on building modern websites, SaaS platforms, business applications, AI solutions, and custom digital systems.
-
-### What I Work On
-
-* 🚀 SaaS & custom business software
-* 📊 Dashboards, admin panels & customer portals
-* 📅 Booking, reservation & appointment systems
-* 💳 Payment & subscription workflows
-* 🔐 Authentication & role-based applications
-* 🔌 API integrations & business workflows
-* 🤖 AI-powered applications & automation
-* 🌐 High-performance business websites
-
-### Engineering Focus
-
-* Full-stack web development
-* Scalable application architecture
-* PostgreSQL & database-driven systems
-* Third-party API integrations
-* Payment gateways & subscription systems
-* Cloud deployment & production infrastructure
-* Responsive UI, performance optimization & SEO
-
-<a href="https://www.nustforge.com">
-  <img src="https://img.shields.io/badge/NUSTFORGE-Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://github.com/nustforge">
-  <img src="https://img.shields.io/badge/NUSTFORGE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
----
-
-## 📚 Open-Source Engineering Resource
-
-### 🧭 Modern Web Development Guide
-
-A practical, evolving reference covering modern web development and production engineering — including frontend architecture, AI engineering, SaaS design, security, APIs, databases, payments, performance, deployment, testing, and developer workflow.
-
-**Focus:** Practical patterns • Production Engineering • SaaS • AI • Security • Cloud
-
-<a href="https://github.com/Harrisbaig7/modern-web-development-guide">
-  <img src="https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
----
+<a name="work"></a>
 
 ## 💼 Featured Projects
+
+| Project | Industry | Focus |
+| --- | --- | --- |
+| [European Cabs](https://europeancabs.com/) | Transportation | Airport transfers, booking and dispatch |
+| [ServiPro](https://servipro.co.uk/) | Property Services | B2B procurement and contract management |
+| [Loft Aesthetics](https://www.loftaesthetics.co.uk/) | Beauty & Wellness | Appointments and salon management |
+| [DonateNotWaste](#donatenotwaste) | AI & Social Impact | Food donation and delivery management |
+| [NUSTFORGE](https://www.nustforge.com) | Software Engineering | Custom software, SaaS and AI solutions |
+
+---
+
+### 🚖 European Cabs — UK Taxi & Airport Transfer Platform
+
+**Development Partner** · [europeancabs.com](https://europeancabs.com/)
+
+<a href="https://europeancabs.com/">
+  <img src="https://img.shields.io/badge/Live%20Platform-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="European Cabs live platform" />
+</a>
+
+A UK-based private-hire and airport transfer platform supporting passenger bookings, automated quotations, dispatch operations and fleet management.
+
+I work with the European Cabs development team on ongoing platform development, feature enhancements and improvements to the customer booking experience.
+
+#### Recent Engineering Contributions
+
+- Homepage redesign and responsive navigation.
+- Booking form usability and accessibility improvements.
+- Google Places address search and autocomplete enhancements.
+- Pickup, drop-off and additional waypoint improvements.
+- Manual address entry and location display refinements.
+- Responsive fleet presentation and vehicle selection interfaces.
+- Airport destination interfaces across 32 airport landing pages.
+- Interactive customer review carousel components.
+- Authentication interface refinements.
+- Mobile responsiveness and cross-device compatibility.
+- Accessibility improvements and automated regression testing.
+- Performance analysis and technical SEO improvements.
+
+<details>
+<summary><strong>Explore Platform Features</strong></summary>
+
+- Customer management, bookings and reservations
+- Automated pricing and fare quotations
+- Driver, vehicle and fleet management
+- Dispatch operations and administrative dashboards
+- Customer authentication and account management
+- Payment gateway integrations
+- Google Maps and Places integrations
+- Multi-stop journey support
+- Responsive interfaces and keyboard accessibility
+- Performance optimisation and technical SEO
+- Role-based workflows and external API integrations
+
+</details>
+
+**Technology Stack**
+
+Next.js • React • TypeScript • Node.js • Prisma • PostgreSQL • Stripe • PayPal • Google Maps • Google Places • REST APIs
+
+---
 
 ### 🏢 ServiPro — Enterprise Procurement SaaS
 
 <a href="https://servipro.co.uk/">
-  <img src="https://img.shields.io/badge/Live%20Platform-111827?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Live%20Platform-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open ServiPro" />
 </a>
 
-Production B2B SaaS platform for UK property and service-contract procurement workflows.
+A B2B SaaS platform designed for UK property management and service-contract procurement.
 
-* Multi-role dashboards for administrators, managing agents & contractors
-* Tender, bidding, procurement & contract workflows
-* Contractor onboarding & UK business verification
-* Subscription & payment workflows
-* Invoicing & document management
-* Notifications & real-time business workflows
-* Role-based authentication & access control
-* PostgreSQL database architecture & cloud document storage
+ServiPro enables managing agents to publish tenders, compare contractor proposals and manage contract awards. Contractors can discover opportunities, submit bids and manage business documentation.
 
-**Stack:** Next.js • React • TypeScript • Node.js • PostgreSQL • Prisma • Stripe • AWS S3
+#### Core Platform Features
+
+- Multi-role dashboards for administrators, managing agents and contractors.
+- Tender publication and competitive bidding.
+- Procurement and contract management workflows.
+- Contractor onboarding and UK business verification.
+- Payment and billing workflows.
+- Invoicing and document management.
+- Real-time notifications and workflow updates.
+- Authentication and role-based access control.
+- PostgreSQL database architecture.
+- Cloud-based document storage.
+- Responsive business dashboards and customer portals.
+
+**Technology Stack**
+
+Next.js • React • TypeScript • Node.js • PostgreSQL • Prisma • Stripe • AWS S3 • REST APIs
 
 ---
 
 ### 💇 Loft Aesthetics — Salon Management Platform
 
 <a href="https://www.loftaesthetics.co.uk/">
-  <img src="https://img.shields.io/badge/Live%20Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Live%20Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Loft Aesthetics" />
 </a>
 
-Production salon platform combining a customer-facing website with business management functionality.
+A commercial salon management platform combining a customer-facing website with administrative tools for daily business operations.
 
-* Service & product management
-* Booking & appointment workflows
-* Secure admin dashboard
-* Authentication & role-based access
-* Payment integration
-* Content management
-* Responsive UI, SEO & performance optimization
+Clients can explore treatments and book appointments online, while salon staff manage services, products, bookings and website content through a dedicated dashboard.
 
-**Stack:** Next.js • React • TypeScript • Supabase • Stripe
+#### Core Platform Features
 
----
+- Treatment, service and product management.
+- Online booking and appointment scheduling.
+- Secure administration dashboard.
+- Authentication and role-based permissions.
+- Stripe payment integration.
+- Website content management.
+- Responsive customer-facing interfaces.
+- Search engine optimisation.
+- Performance and usability improvements.
 
-### 🚖 European Cabs — UK Taxi & Airport Transfer Platform
+**Technology Stack**
 
-**Live Production Platform | Development Partner**
-
-A UK-based private-hire and airport transfer platform supporting customer bookings, automated quotations, dispatch operations and fleet management.
-
-Actively contributing to ongoing platform development, feature enhancements and production-focused improvements.
-
-- Booking and reservation management
-- Automated pricing and quotation workflows
-- Driver, vehicle and fleet management
-- Dispatch operations and administrative dashboards
-- Payment integrations and customer authentication
-- Google Maps and Places integration
-- Responsive UI/UX and accessibility improvements
-- Performance optimisation and SEO
-- Role-based workflows and API integrations
-
-**Tech Stack:** Next.js • TypeScript • Node.js • Prisma • PostgreSQL • Stripe • REST APIs
-
-**Live Website:** [europeancabs.com](https://europeancabs.com/)
+Next.js • React • TypeScript • Supabase • Stripe
 
 ---
+
+<a name="donatenotwaste"></a>
 
 ### 🤖 DonateNotWaste — AI-Powered Food Waste Platform
 
-🏆 **1st Position — University Final Year Project Expo**
+🏆 **First Position — University Final Year Project Expo**
 
-Web and mobile platform focused on food donation, delivery tracking, fundraising and administration.
+A web and mobile platform designed to reduce food waste through technology, intelligent food classification and coordinated donation management.
 
-* Food donation management
-* Delivery & logistics workflows
-* Fundraising features
-* Admin management
-* AI-powered food image classification
-* Real-time detection capabilities
+The platform combines artificial intelligence with food donation, delivery tracking, fundraising and administrative functionality.
 
-**Stack:** React • Node.js • MongoDB • AI/ML • Mobile Technologies
+#### Core Platform Features
+
+- Food donation management.
+- Delivery tracking and logistics coordination.
+- Fundraising functionality.
+- Administrative management.
+- AI-powered food image classification.
+- Real-time detection capabilities.
+- Web and mobile application interfaces.
+
+**Technology Stack**
+
+React • Node.js • MongoDB • Artificial Intelligence • Machine Learning • Mobile Technologies
 
 ---
 
 ### 🌐 NUSTFORGE — Software Engineering Studio
 
 <a href="https://www.nustforge.com">
-  <img src="https://img.shields.io/badge/Visit%20NUSTFORGE-111827?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Visit%20NUSTFORGE-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit NUSTFORGE" />
 </a>
 
-My software engineering studio focused on building production websites, SaaS platforms, business applications, AI solutions and custom digital systems.
+I founded NUSTFORGE to develop commercial websites, SaaS platforms, business applications, AI solutions and custom digital systems.
 
-**Focus:** Full-Stack Development • SaaS • Business Software • AI • Automation • Cloud • SEO
+I work with clients to understand their business processes, identify opportunities for improvement and develop software that supports their operational and commercial requirements.
+
+**Core Expertise**
+
+Full-Stack Development • SaaS • Business Software • AI • Automation • Cloud Infrastructure • SEO
 
 ---
 
+## ⚡ What I Build
+
+I develop customer-facing applications and internal business systems that support day-to-day operations.
+
+| Specialisation | Solutions |
+| --- | --- |
+| 🚀 SaaS & Business Applications | Multi-role platforms, customer portals and operational systems |
+| 📊 Dashboards & Admin Panels | Business management, reporting and administrative interfaces |
+| 📅 Booking & Appointment Systems | Reservations, fare quotations and service scheduling |
+| 🛒 E-commerce & Payments | Product catalogues, checkout, subscriptions and invoicing |
+| 🔐 Authentication & Access Control | Authentication, account recovery and role-based permissions |
+| 🔌 APIs & Integrations | Maps, address search, webhooks and third-party services |
+| 🤖 AI & Automation | Image classification, AI assistants and automated business tasks |
+| 📱 Web & Mobile Applications | Responsive and cross-device application experiences |
+| ☁️ Cloud Software & Deployments | Application hosting, storage and CI/CD pipelines |
+| 🌐 Business Websites | Corporate websites, service directories and digital platforms |
+
+---
+
+<a name="studio"></a>
+
+## 🏢 NUSTFORGE
+
+<p align="center">
+  <a href="https://www.nustforge.com">
+    <img src="https://www.nustforge.com/api/og?v=github-org" alt="NUSTFORGE — Software Engineering Studio" width="100%" />
+  </a>
+</p>
+
+**NUSTFORGE** is my software engineering studio specialising in modern web development, SaaS platforms, enterprise applications, artificial intelligence and custom business software.
+
+I work directly with clients to understand how their businesses operate and develop solutions that improve customer experiences, simplify administrative work and support long-term growth.
+
+### What I Work On
+
+- 🚀 SaaS platforms and custom business software
+- 📊 Dashboards, admin panels and customer portals
+- 📅 Booking, reservation and appointment systems
+- 💳 Payment processing and subscription billing
+- 🔐 Authentication and role-based applications
+- 🔌 API integrations and business workflows
+- 🤖 AI-powered applications and automation
+- 🌐 High-performance business websites
+
+### Engineering Focus
+
+- Full-stack application development.
+- Scalable and maintainable application architecture.
+- PostgreSQL and database-driven systems.
+- Third-party API integrations.
+- Payment gateways and subscription systems.
+- Cloud deployment and production infrastructure.
+- Responsive UI/UX implementation.
+- Accessibility and performance optimisation.
+- Technical SEO and search visibility.
+- Automated testing and quality assurance.
+
+<a href="https://www.nustforge.com">
+  <img src="https://img.shields.io/badge/NUSTFORGE-Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NUSTFORGE Website" />
+</a>
+<a href="https://github.com/nustforge">
+  <img src="https://img.shields.io/badge/NUSTFORGE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="NUSTFORGE GitHub" />
+</a>
+
+---
+
+<a name="guide"></a>
+
+## 📚 Open-Source Engineering Resource
+
+### 🧭 Modern Web Development Guide
+
+I maintain the [Modern Web Development Guide](https://github.com/Harrisbaig7/modern-web-development-guide) as a practical, evolving reference for developers building modern web applications, SaaS products and AI-powered systems.
+
+It covers practical engineering decisions throughout the software development lifecycle.
+
+### Topics Covered
+
+- Modern frontend architecture
+- React, Next.js and TypeScript
+- Backend engineering and API design
+- SaaS architecture and system design
+- Artificial intelligence and AI integrations
+- Database design and optimisation
+- Authentication and application security
+- Payments, subscriptions and webhooks
+- Performance engineering
+- Cloud infrastructure and deployment
+- Testing, debugging and observability
+- Git, code review and development workflows
+
+**Focus Areas**
+
+Practical Engineering • Production Systems • SaaS • AI • Security • Cloud
+
+<a href="https://github.com/Harrisbaig7/modern-web-development-guide">
+  <img src="https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="View Modern Web Development Guide" />
+</a>
+
+---
+
+<a name="skills"></a>
+
 ## 🧠 Technical Expertise
 
-### Frontend
+### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxt,ts,tailwind,bootstrap,materialui" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxt,ts,tailwind,bootstrap,materialui" alt="Frontend technologies" />
 </p>
 
-### Backend
+- React.js and Next.js
+- JavaScript and TypeScript
+- Vue.js and Nuxt.js
+- Tailwind CSS
+- Bootstrap and Material UI
+- Responsive UI/UX implementation
+- Component-based architecture
+- Accessibility and frontend performance
+
+### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,django" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,django" alt="Backend technologies" />
 </p>
 
-### Databases
+- Node.js and Express.js
+- NestJS
+- Laravel
+- Django
+- REST API development
+- Authentication and authorisation
+- Business logic implementation
+- Third-party service integrations
+
+### Databases & Data Engineering
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,supabase" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,supabase,prisma" alt="Database technologies" />
 </p>
+
+- PostgreSQL
+- Prisma ORM
+- MongoDB
+- MySQL
+- Firebase
+- Supabase
+- Relational database design
+- Data modelling and query optimisation
 
 ### Cloud & DevOps
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github" alt="Cloud and DevOps technologies" />
 </p>
+
+- Amazon Web Services
+- AWS S3
+- Docker
+- Vercel
+- Git and GitHub
+- CI/CD workflows
+- Cloud application deployment
+- Production infrastructure management
 
 ### AI & Automation
 
-* 🤖 AI Chatbots & AI Assistants
-* 🧠 AI API Integration
-* 👁️ Image Classification
-* ✨ Prompt Engineering
-* ⚙️ Workflow & Business Automation
-* 🐍 Python Automation
+<p>
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
+</p>
+
+- 🤖 AI chatbots and intelligent assistants
+- 🧠 AI API integration
+- 👁️ Image classification and real-time detection
+- ✨ Prompt engineering
+- ⚙️ Workflow and business automation
+- 🐍 Python automation
+- 🔌 AI-powered application integrations
 
 ### Payments & Integrations
 
-* 💳 Stripe & Payment Gateways
-* 🔄 Subscription & Billing Systems
-* 📅 Booking & Reservation Integrations
-* 🔌 REST APIs & Third-Party Integrations
-* 🪝 Webhooks & API Workflows
+- 💳 Stripe and payment gateway integrations
+- 💰 PayPal payment workflows
+- 🔄 Subscription and billing systems
+- 📅 Booking and reservation integrations
+- 📍 Google Maps and Places integrations
+- 🔌 REST APIs and third-party integrations
+- 🪝 Webhooks and event processing
 
 ### Software Engineering
 
-* 🏢 SaaS Application Development
-* 🔐 Authentication & Role-Based Access Control
-* 📊 Business & Admin Dashboards
-* 🛒 E-commerce Systems
-* 📱 Web & Mobile Applications
-* 🎨 Responsive UI/UX Implementation
-* 🚀 Performance Optimization
-* 🔍 SEO & Technical SEO
-* 🧩 System Design
+- 🏢 SaaS application development
+- 🔐 Authentication and role-based access control
+- 📊 Business and administration dashboards
+- 🛒 E-commerce systems
+- 📱 Web and mobile applications
+- 🎨 Responsive UI/UX implementation
+- 🚀 Performance optimisation
+- ♿ Web accessibility
+- 🔍 SEO and technical SEO
+- 🧩 System design and software architecture
+- 🧪 Automated testing and regression prevention
 
 ### Development & Collaboration Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,aws,vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,aws,vercel" alt="Development and collaboration tools" />
 </p>
 
-* 🧪 API Testing & Debugging
-* 🐛 Troubleshooting & Problem Solving
-* ✅ Testing & Quality Assurance
-* 🔄 CI/CD & Deployment Workflows
-* 📋 Project & Task Management
-* 🤝 Team Collaboration & Development Workflows
+- 🧪 API testing and debugging with Postman
+- 🐛 Troubleshooting and root cause analysis
+- ✅ Testing and quality assurance
+- 🔄 CI/CD and deployment workflows
+- 📋 Project and task management
+- 🤝 Team collaboration and code reviews
+- 🌿 Git branching and version control
+- 📝 Technical documentation
+- 📊 Jira-based development workflows
 
 ---
 
 ## 🏗️ Engineering Focus
 
-I enjoy building software around real business requirements, focusing on reliable workflows, maintainable architecture, and polished production experiences.
+I approach software development by understanding how a business operates, identifying the technical requirements and building systems that remain reliable as the product evolves.
 
-* 🚀 Turning business requirements into production-ready software
-* 🏢 Designing SaaS & multi-role business platforms
-* 🔄 Building complex business workflows and operational systems
-* 💳 Implementing payments, subscriptions & transactional workflows
-* 📅 Developing booking, reservation & appointment experiences
-* 📊 Building dashboards for business operations and management
-* 🔌 Connecting systems through APIs and third-party services
-* 🤖 Applying AI and automation to practical business use cases
-* ☁️ Taking applications from development through production deployment
-* 🎯 Improving usability, performance, accessibility & SEO
+| Engineering Practice | My Approach |
+| --- | --- |
+| Business Requirements | Translate operational requirements into testable software features. |
+| SaaS Architecture | Design applications supporting multiple roles and business processes. |
+| System Design | Establish clear boundaries between interfaces, services and data. |
+| Database Engineering | Model relationships and maintain data integrity. |
+| Operational Workflows | Account for business processes, dependencies and failure scenarios. |
+| Payments | Handle billing states, payment failures and subscription changes. |
+| Booking Systems | Maintain consistent reservation details throughout the customer journey. |
+| Dashboards | Present relevant information for operational decision-making. |
+| API Integrations | Define data contracts, validation and error handling. |
+| AI & Automation | Apply intelligent technologies to practical business requirements. |
+| Cloud Delivery | Prepare, test and verify application deployments. |
+| Quality Assurance | Protect existing functionality through automated and manual testing. |
+| User Experience | Improve usability, performance, accessibility and responsiveness. |
+| Technical SEO | Improve website structure, discoverability and search visibility. |
 
 ---
 
-## 📊 GitHub Engineering Stats
+<a name="activity"></a>
 
+## 📊 GitHub Engineering Stats
 
 <p align="center">
   <img
     src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Harrisbaig7&theme=github_dark"
-    alt="GitHub Profile Details"
+    alt="Muhammad Harris Baig GitHub Profile Details"
     width="98%"
   />
 </p>
@@ -343,7 +510,6 @@ I enjoy building software around real business requirements, focusing on reliabl
 
 <div align="center">
 
-
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
@@ -370,19 +536,25 @@ I enjoy building software around real business requirements, focusing on reliabl
 
 ## 🎯 Currently Focused On
 
-* 🚀 Building and scaling production-ready SaaS platforms
-* 🤖 Developing practical AI-powered applications & automation
-* 🏢 Creating business software around real-world workflows
-* ☁️ Improving cloud architecture, deployment & infrastructure
-* 🧩 Designing scalable, maintainable full-stack systems
-* 🌍 Working with international clients and global businesses
-* 📚 Continuously exploring modern technologies and better engineering practices
+- 🚀 Building and scaling production-ready SaaS platforms.
+- 🤖 Developing practical AI-powered applications and automation systems.
+- 🏢 Creating business software around real operational requirements.
+- 🚖 Improving transportation, airport transfer and booking experiences.
+- ☁️ Strengthening cloud architecture, deployment and infrastructure.
+- 🧩 Designing scalable and maintainable full-stack systems.
+- ♿ Improving accessibility, responsiveness and application performance.
+- 🌍 Collaborating with international clients and development teams.
+- 📚 Exploring modern technologies and sharing engineering knowledge through open-source resources.
 
 ---
 
+<a name="connect"></a>
+
 ## 🤝 Let's Connect
 
-I'm always open to discussing software engineering, SaaS products, AI automation, business applications, and potential collaborations.
+I'm always open to discussing software engineering, SaaS products, AI automation, enterprise applications and potential collaborations.
+
+If you're building a product, improving an existing platform or exploring opportunities for business automation, I'd be happy to connect.
 
 <p align="center">
   <a href="mailto:baigharris77@gmail.com">
@@ -402,6 +574,16 @@ I'm always open to discussing software engineering, SaaS products, AI automation
   </a>
 </p>
 
+---
+
 <p align="center">
-  <sub>Full Stack Engineering • SaaS • AI & Automation • Business Software</sub>
+  <strong>Muhammad Harris Baig</strong>
+</p>
+
+<p align="center">
+  <sub>Full Stack Engineering • SaaS • Artificial Intelligence • Automation • Business Software</sub>
+</p>
+
+<p align="center">
+  <sub>Founder of NUSTFORGE • Building software for businesses worldwide.</sub>
 </p>
