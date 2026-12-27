@@ -157,19 +157,27 @@ Production salon platform combining a customer-facing website with business mana
 
 ---
 
-### 🚖 UK Taxi Dispatch SaaS
+### 🚖 European Cabs — UK Taxi & Airport Transfer Platform
 
-Private-hire operational SaaS platform built around booking, dispatch and fleet management workflows.
+**Live Production Platform | Development Partner**
 
-* Booking & reservation management
-* Pricing & payment workflows
-* Driver & vehicle management
-* Customer management
-* Dispatch operations
-* Administrative dashboards
-* Role-based workflows & API integrations
+A UK-based private-hire and airport transfer platform supporting customer bookings, automated quotations, dispatch operations and fleet management.
 
-**Stack:** Next.js • Node.js • Prisma • PostgreSQL • Stripe • REST APIs
+Actively contributing to ongoing platform development, feature enhancements and production-focused improvements.
+
+- Booking and reservation management
+- Automated pricing and quotation workflows
+- Driver, vehicle and fleet management
+- Dispatch operations and administrative dashboards
+- Payment integrations and customer authentication
+- Google Maps and Places integration
+- Responsive UI/UX and accessibility improvements
+- Performance optimisation and SEO
+- Role-based workflows and API integrations
+
+**Tech Stack:** Next.js • TypeScript • Node.js • Prisma • PostgreSQL • Stripe • REST APIs
+
+**Live Website:** [europeancabs.com](https://europeancabs.com/)
 
 ---
 
