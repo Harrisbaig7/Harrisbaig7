@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-  I build SaaS platforms, enterprise business applications, booking systems, e-commerce solutions, AI-powered applications and automation tools.
+  Building reliable, scalable and intelligent software for real-world business challenges.
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.nustforge.com">NUSTFORGE</a> •
+  <a href="https://www.nustforge.com/">NUSTFORGE</a> •
   <a href="https://harris-baig-portfolio.vercel.app/">Portfolio</a> •
   <a href="https://www.linkedin.com/in/harrisbaig7/">LinkedIn</a> •
   <a href="https://github.com/Harrisbaig7">GitHub</a> •
@@ -25,10 +25,10 @@
 </p>
 
 <p align="center">
-  <a href="#work">Featured Projects</a> •
+  <a href="#work">Projects</a> •
   <a href="#studio">Studio</a> •
+  <a href="#skills">Expertise</a> •
   <a href="#guide">Open Source</a> •
-  <a href="#skills">Technical Expertise</a> •
   <a href="#activity">GitHub Activity</a> •
   <a href="#connect">Contact</a>
 </p>
@@ -37,22 +37,18 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full-Stack & AI Engineer** with **5+ years of experience** designing, developing and deploying software for UK-based and international clients.
+I'm a **Full-Stack & AI Engineer with 5+ years of experience** designing, developing and deploying software for UK-based and international clients.
 
-My work spans the complete software development lifecycle, from understanding business requirements and designing user experiences to backend architecture, database engineering, API integrations, testing, production deployment and ongoing application maintenance.
+My experience spans the complete software development lifecycle — from business requirements and system architecture to frontend development, backend engineering, database design, API integrations, testing, cloud deployment and ongoing application maintenance.
 
-I build software that supports real business operations, with particular experience in transportation, procurement, energy analytics, human resources, appointment management, e-commerce and business automation.
+I build SaaS platforms, enterprise applications, booking systems, e-commerce solutions and intelligent automation tools that support real business operations.
 
-- 🚀 **Founder of [NUSTFORGE](https://www.nustforge.com)** — my independent software engineering studio.
-- 💻 **Full-Stack & AI Engineer** specialising in modern web technologies and business applications.
-- 🏗️ Experienced in SaaS platforms, multi-role applications, dashboards and operational systems.
-- ☁️ Hands-on experience with AWS, Vercel, Docker, CI/CD and production infrastructure.
-- 🤖 Developing AI-powered applications, intelligent integrations and business automation workflows.
-- 🔐 Focused on application security, data integrity and production reliability.
-- 🌍 Collaborating with UK-based and international clients across global markets.
-- 🤝 Working with development teams on commercial software platforms and ongoing product development.
-
-I prioritise clean architecture, maintainable code, accessibility, performance, reliable deployments and intuitive user experiences.
+- 🚀 Founder of **[NUSTFORGE](https://www.nustforge.com/)**, an independent software engineering studio.
+- 🏗️ Experienced in full-stack development, SaaS architecture and multi-role business applications.
+- 🤖 Focused on artificial intelligence, intelligent integrations and business automation.
+- ☁️ Hands-on experience with cloud infrastructure, CI/CD and production deployments.
+- 🔐 Committed to application security, accessibility, performance and data integrity.
+- 🌍 Collaborating with international clients and software engineering teams.
 
 ---
 
@@ -63,117 +59,106 @@ I prioritise clean architecture, maintainable code, accessibility, performance, 
 | Project | Industry | Engineering Focus |
 | --- | --- | --- |
 | [European Cabs](https://europeancabs.com/) | Transportation | Full-stack engineering, booking and dispatch |
-| [ServiPro](https://servipro.co.uk/) | Property Services | Enterprise procurement and contract management |
-| [Electricity Tracker](#electricity-tracker) | Energy & Analytics | Intelligent billing, forecasting and automation |
-| [UCBS HR Onboarding Portal](#ucbs) | Business Operations | Digital employee onboarding and HR workflows |
-| [Loft Aesthetics](https://www.loftaesthetics.co.uk/) | Beauty & Wellness | Appointment booking and salon management |
-| [Eva Hair Salon](#eva-hair-salon) | Beauty & Wellness | Digital salon solutions |
-| [Golden Rose](#golden-rose) | E-commerce | Online retail and digital commerce |
-| [The Cube Cab Co Amesbury](https://www.themilitarytaxico.com/) | Transportation | Booking systems and digital transformation |
-| [DonateNotWaste](#donatenotwaste) | AI & Social Impact | Intelligent food donation and delivery management |
-| [NUSTFORGE](https://www.nustforge.com/) | Software Engineering | Custom software, SaaS and AI solutions |
+| [ServiPro](https://servipro.co.uk/) | Property Services | Enterprise procurement SaaS |
+| [Electricity Tracker](#electricity-tracker) | Energy & Analytics | Intelligent billing and forecasting |
+| [UCBS Ltd](https://www.ucbsltd.co.uk/) | Business Services | Corporate website and digital business presence |
+| [UCBS HR Onboarding Portal](https://www.ucbshrportal.com/) | Business Operations | Digital onboarding and HR workflows |
+| [Loft Aesthetics](https://www.loftaesthetics.co.uk/) | Beauty & Wellness | Salon management and appointments |
+| [Eva Hair Salon](https://www.evahair.co.uk/) | Beauty & Wellness | Digital salon solutions |
+| [The Golden Rose](https://www.thegoldenrose.store/) | E-commerce | Digital retail and shopping experiences |
+| [The Cube Cab Co Amesbury](https://www.themilitarytaxico.com/) | Transportation | Booking and digital transformation |
+| [DonateNotWaste](#donatenotwaste) | AI & Social Impact | Intelligent food donation management |
+| [NUSTFORGE](https://www.nustforge.com/) | Software Engineering | Custom software, SaaS and AI |
 
-The following portfolio includes independent projects, commercial client engagements, collaborative engineering work and products developed throughout my professional career.
+My portfolio includes independent projects, commercial client engagements, collaborative engineering work and products developed throughout my professional career.
 
 ---
 
 ### 🚖 European Cabs — UK Taxi & Airport Transfer Platform
 
-**Full-Stack Engineer & Development Partner** · [europeancabs.com](https://europeancabs.com/)
+**Full-Stack Engineer & Development Partner**
+
+A UK-based private-hire and airport transfer platform supporting passenger bookings, automated quotations, dispatch operations and fleet management.
+
+I collaborate with the European Cabs engineering team on full-stack development, backend services, database-driven workflows, API integrations, production deployments, quality assurance and ongoing platform maintenance.
 
 <a href="https://europeancabs.com/">
   <img src="https://img.shields.io/badge/Live%20Platform-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="European Cabs live platform" />
 </a>
 
-A UK-based private-hire and airport transfer platform supporting passenger bookings, automated quotations, dispatch operations and fleet management.
+<details>
+<summary><strong>Engineering Contributions & Platform Features</strong></summary>
 
-I collaborate with the European Cabs engineering team on the ongoing development, maintenance and enhancement of the platform, contributing across the complete software development lifecycle.
+<br/>
 
-My responsibilities span frontend development, backend engineering, database-driven workflows, API integrations, production deployments, quality assurance and platform reliability.
+**Engineering Contributions**
 
-#### Engineering Responsibilities & Contributions
-
-- Full-stack application development and ongoing platform enhancements.
+- Full-stack development and ongoing platform enhancements.
 - Backend services, API integrations and business logic.
-- Database-driven workflows and application data integrity.
+- Database-driven workflows and data integrity.
 - Booking, quotation and reservation system improvements.
-- Production deployment and release management.
-- Technical troubleshooting and application maintenance.
+- Production deployment, release management and maintenance.
 - Homepage redesign and responsive navigation.
 - Booking form usability and accessibility improvements.
 - Google Places address search and autocomplete enhancements.
 - Pickup, drop-off and additional waypoint improvements.
 - Manual address entry and location display refinements.
-- Responsive fleet presentation and vehicle selection interfaces.
+- Responsive fleet presentation and vehicle selection.
 - Airport destination interfaces across 32 airport landing pages.
 - Interactive customer review carousel components.
 - Authentication interface refinements.
 - Mobile responsiveness and cross-device compatibility.
-- Accessibility improvements and automated regression testing.
+- Accessibility, automated regression testing and quality assurance.
 - Performance analysis and technical SEO improvements.
-- Collaborative development, version control and Jira-based workflows.
+- Collaborative development, Git and Jira-based workflows.
 
-<details>
-<summary><strong>Explore Platform Features</strong></summary>
+**Platform Features**
 
-- Customer management, bookings and reservations
-- Automated pricing and fare quotations
-- Driver, vehicle and fleet management
-- Dispatch operations and administrative dashboards
-- Customer authentication and account management
-- Payment gateway integrations
-- Google Maps and Places integrations
-- Multi-stop journey support
-- Responsive interfaces and keyboard accessibility
-- Performance optimisation and technical SEO
-- Role-based workflows and external API integrations
+- Customer management, bookings and reservations.
+- Automated pricing and fare quotations.
+- Driver, vehicle and fleet management.
+- Dispatch operations and administrative dashboards.
+- Customer authentication and account management.
+- Payment gateway integrations.
+- Google Maps and Places integrations.
+- Multi-stop journey support.
+- Role-based workflows and external API integrations.
 
 </details>
 
-**Technology Stack**
-
-Next.js • React • TypeScript • Node.js • Prisma • PostgreSQL • Stripe • PayPal • Google Maps • Google Places • REST APIs
+**Stack:** Next.js • React • TypeScript • Node.js • Prisma • PostgreSQL • Stripe • PayPal • Google Maps • Google Places • REST APIs
 
 ---
 
 ### 🏢 ServiPro — Enterprise Procurement SaaS
 
+A B2B SaaS platform for UK property management and service-contract procurement, connecting managing agents and contractors through digital tendering, competitive bidding and contract management workflows.
+
 <a href="https://servipro.co.uk/">
   <img src="https://img.shields.io/badge/Live%20Platform-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open ServiPro" />
 </a>
 
-A B2B SaaS platform designed for UK property management and service-contract procurement.
+<details>
+<summary><strong>Platform Features & Engineering Focus</strong></summary>
 
-ServiPro enables managing agents to publish tenders, compare contractor proposals and manage contract awards. Contractors can discover opportunities, submit bids and manage business documentation.
-
-#### Core Platform Features
+<br/>
 
 - Multi-role dashboards for administrators, managing agents and contractors.
 - Tender publication and competitive bidding.
 - Procurement and contract management workflows.
-- Contractor onboarding and UK business verification workflows.
-- Payment and billing workflows.
-- Invoicing and document management.
+- Contractor onboarding and UK business verification.
+- Payment, billing and invoicing workflows.
+- Document management and cloud-based storage.
 - Real-time notifications and workflow updates.
 - Authentication and role-based access control.
-- PostgreSQL database architecture.
-- Cloud-based document storage.
+- PostgreSQL database architecture and data integrity.
 - Responsive business dashboards and customer portals.
+- Enterprise SaaS architecture and third-party integrations.
+- Application security, automated testing and cloud deployment.
 
-#### Engineering Focus
+</details>
 
-- Enterprise SaaS architecture.
-- Full-stack application development.
-- Multi-role business workflows.
-- Application security and access control.
-- Database engineering and data integrity.
-- Third-party service integrations.
-- Automated testing and quality assurance.
-- Cloud deployment and application maintenance.
-
-**Technology Stack**
-
-Next.js • React • TypeScript • Node.js • PostgreSQL • Prisma • Stripe • AWS S3 • REST APIs
+**Stack:** Next.js • React • TypeScript • Node.js • PostgreSQL • Prisma • Stripe • AWS S3 • REST APIs
 
 ---
 
@@ -181,13 +166,16 @@ Next.js • React • TypeScript • Node.js • PostgreSQL • Prisma • Strip
 
 ### ⚡ Electricity Tracker — Intelligent Energy Analytics & Billing Platform
 
-**Full-Stack Development · Energy Analytics · Intelligent Automation**
+An intelligent electricity monitoring and billing application combining consumption analytics, tariff-based billing, historical data, forecasting and automated meter-reading workflows.
 
-An intelligent electricity monitoring and billing application designed to help consumers understand energy consumption, anticipate electricity expenses and make informed decisions about their usage.
+Designed to help consumers understand electricity consumption, anticipate expenses and make informed energy-management decisions.
 
-The platform combines consumption analytics, tariff-based billing calculations, historical data, intelligent forecasting and automated meter-reading workflows.
+**Status:** Active development and validation.
 
-#### Core Platform Features
+<details>
+<summary><strong>Platform Features & Engineering Focus</strong></summary>
+
+<br/>
 
 - Electricity consumption monitoring and historical analytics.
 - Dynamic IESCO tariff-based billing calculations.
@@ -200,20 +188,39 @@ The platform combines consumption analytics, tariff-based billing calculations, 
 - User-specific data isolation and secure authentication.
 - Interactive dashboards and visual reporting.
 - Responsive mobile and desktop interfaces.
+- Complex billing rules and tariff boundary validation.
+- Intelligent document and image processing.
+- Maintainable full-stack architecture.
 - Automated regression testing and billing validation.
 
-#### Engineering Focus
+</details>
 
-- Complex billing rules and tariff boundary validation.
-- Data integrity and accurate consumption calculations.
-- Intelligent document and image processing.
-- Offline-capable application workflows.
-- Application security and reliability.
-- Responsive dashboard engineering.
-- Maintainable full-stack architecture.
-- Automated quality assurance and regression prevention.
+**Focus:** Energy Analytics • Billing Engines • OCR • Forecasting • Automation • Offline-Capable Systems
 
-**Project Status:** Active development and validation.
+---
+
+### 🏢 UCBS Ltd — Corporate Business Website
+
+A corporate website supporting the company's digital business presence, service presentation and customer engagement.
+
+<a href="https://www.ucbsltd.co.uk/">
+  <img src="https://img.shields.io/badge/Live%20Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit UCBS Ltd" />
+</a>
+
+<details>
+<summary><strong>Engineering Focus</strong></summary>
+
+<br/>
+
+- Corporate website development.
+- Business service presentation.
+- Responsive customer-facing interfaces.
+- Professional digital business presence.
+- Customer engagement and user experience.
+
+</details>
+
+**Focus:** Corporate Web Development • Business Digitisation • Responsive UI/UX
 
 ---
 
@@ -221,38 +228,42 @@ The platform combines consumption analytics, tariff-based billing calculations, 
 
 ### 🏢 UCBS — HR Onboarding Portal
 
-**Business Software · HR Digitisation · Administrative Workflows**
-
 A business application focused on digitising employee onboarding, administrative processes and HR management workflows.
 
-The project addresses the need for structured employee onboarding and more efficient internal business operations.
+<a href="https://www.ucbshrportal.com/">
+  <img src="https://img.shields.io/badge/Live%20Platform-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open UCBS HR Portal" />
+</a>
 
-#### Engineering Focus
+<details>
+<summary><strong>Engineering Focus</strong></summary>
+
+<br/>
 
 - Digital employee onboarding workflows.
-- Administrative interfaces.
+- Administrative interfaces and dashboards.
 - Business process digitisation.
 - Structured information management.
 - Responsive application experiences.
 - Full-stack business software development.
 
-**Core Expertise**
+</details>
 
-Business Process Automation • Administrative Dashboards • Digital Onboarding • Full-Stack Development
+**Focus:** HR Digitisation • Business Automation • Administrative Workflows
 
 ---
 
 ### 💇 Loft Aesthetics — Salon Management Platform
 
+A commercial salon management platform combining a customer-facing website with administrative tools for appointment scheduling, treatment management and daily business operations.
+
 <a href="https://www.loftaesthetics.co.uk/">
   <img src="https://img.shields.io/badge/Live%20Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Loft Aesthetics" />
 </a>
 
-A commercial salon management platform combining a customer-facing website with administrative tools for daily business operations.
+<details>
+<summary><strong>Platform Features</strong></summary>
 
-Clients can explore treatments and book appointments online, while salon staff manage services, products, bookings and website content through a dedicated dashboard.
-
-#### Core Platform Features
+<br/>
 
 - Treatment, service and product management.
 - Online booking and appointment scheduling.
@@ -261,12 +272,11 @@ Clients can explore treatments and book appointments online, while salon staff m
 - Stripe payment integration.
 - Website content management.
 - Responsive customer-facing interfaces.
-- Search engine optimisation.
-- Performance and usability improvements.
+- SEO, performance and usability improvements.
 
-**Technology Stack**
+</details>
 
-Next.js • React • TypeScript • Supabase • Stripe
+**Stack:** Next.js • React • TypeScript • Supabase • Stripe
 
 ---
 
@@ -274,9 +284,16 @@ Next.js • React • TypeScript • Supabase • Stripe
 
 ### 💇 Eva Hair Salon — Digital Business Platform
 
-A digital solution designed around the needs of the beauty and salon industry, supporting customer engagement and online business operations.
+A customer-focused digital solution for the beauty and salon industry, supporting service presentation, customer engagement and online business operations.
 
-#### Engineering Focus
+<a href="https://www.evahair.co.uk/">
+  <img src="https://img.shields.io/badge/Live%20Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Eva Hair Salon" />
+</a>
+
+<details>
+<summary><strong>Engineering Focus</strong></summary>
+
+<br/>
 
 - Customer-facing digital experiences.
 - Salon service presentation.
@@ -285,19 +302,26 @@ A digital solution designed around the needs of the beauty and salon industry, s
 - User experience and accessibility.
 - Professional digital business presence.
 
-**Core Expertise**
+</details>
 
-Web Development • Responsive UI/UX • Business Digitisation • Customer Experience
+**Focus:** Web Development • Responsive UI/UX • Business Digitisation
 
 ---
 
 <a name="golden-rose"></a>
 
-### 🛍️ Golden Rose — E-commerce Platform
+### 🛍️ The Golden Rose — E-commerce Platform
 
 An e-commerce project focused on digital retail, product presentation and customer shopping experiences.
 
-#### Engineering Focus
+<a href="https://www.thegoldenrose.store/">
+  <img src="https://img.shields.io/badge/Live%20Store-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit The Golden Rose" />
+</a>
+
+<details>
+<summary><strong>Engineering Focus</strong></summary>
+
+<br/>
 
 - Digital product presentation.
 - E-commerce interfaces.
@@ -306,21 +330,24 @@ An e-commerce project focused on digital retail, product presentation and custom
 - Online retail workflows.
 - Usability and business-focused design.
 
-**Core Expertise**
+</details>
 
-E-commerce Development • Product Presentation • Responsive Interfaces • Digital Retail
+**Focus:** E-commerce Development • Digital Retail • Responsive Interfaces
 
 ---
 
 ### 🚕 The Cube Cab Co Amesbury — UK Transportation Website
 
+A commercial transportation website supporting customer bookings, business enquiries and digital customer engagement.
+
 <a href="https://www.themilitarytaxico.com/">
   <img src="https://img.shields.io/badge/Live%20Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="The Cube Cab Co Amesbury" />
 </a>
 
-A commercial UK transportation website supporting customer bookings, business enquiries and digital customer engagement.
+<details>
+<summary><strong>Engineering Contributions</strong></summary>
 
-#### Engineering Contributions
+<br/>
 
 - Business rebranding and website modernisation.
 - Responsive customer-facing interfaces.
@@ -331,9 +358,9 @@ A commercial UK transportation website supporting customer bookings, business en
 - Production deployment and live validation.
 - Cross-device compatibility and regression testing.
 
-**Engineering Focus**
+</details>
 
-Web Development • Booking Workflows • Email Integrations • Responsive Design • Production Deployment
+**Focus:** Booking Workflows • Email Integrations • Responsive Design • Deployment
 
 ---
 
@@ -343,11 +370,12 @@ Web Development • Booking Workflows • Email Integrations • Responsive Desi
 
 🏆 **First Position — University Final Year Project Expo**
 
-A web and mobile platform designed to reduce food waste through technology, intelligent food classification and coordinated donation management.
+A web and mobile platform designed to reduce food waste through artificial intelligence, intelligent food classification and coordinated donation management.
 
-The platform combines artificial intelligence with food donation, delivery tracking, fundraising and administrative functionality.
+<details>
+<summary><strong>Platform Features</strong></summary>
 
-#### Core Platform Features
+<br/>
 
 - Food donation management.
 - Delivery tracking and logistics coordination.
@@ -357,142 +385,45 @@ The platform combines artificial intelligence with food donation, delivery track
 - Real-time detection capabilities.
 - Web and mobile application interfaces.
 
-**Technology Stack**
+</details>
 
-React • Node.js • MongoDB • Artificial Intelligence • Machine Learning • Mobile Technologies
-
----
-
-### 🌐 NUSTFORGE — Software Engineering Studio
-
-<a href="https://www.nustforge.com">
-  <img src="https://img.shields.io/badge/Visit%20NUSTFORGE-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit NUSTFORGE" />
-</a>
-
-I founded NUSTFORGE as an independent software engineering studio focused on building modern, scalable and reliable digital solutions for businesses worldwide.
-
-NUSTFORGE brings together my 5+ years of software development experience across full-stack engineering, SaaS platforms, enterprise applications, artificial intelligence, business automation and cloud-based systems.
-
-As founder, I focus on technical strategy, software architecture, hands-on development, client collaboration, quality assurance and practical software delivery.
-
-My professional portfolio includes independent projects, commercial client engagements and collaborative engineering work undertaken throughout my development career.
-
-Through NUSTFORGE, I aim to help businesses transform complex operational requirements into secure, maintainable and user-friendly software.
-
-**Core Expertise**
-
-Full-Stack Development • SaaS • Enterprise Applications • Business Software • AI • Automation • Cloud Infrastructure • Technical Consulting • SEO
-
----
-
-## ⚡ What I Build
-
-I develop customer-facing applications and internal business systems that support day-to-day operations.
-
-| Specialisation | Solutions |
-| --- | --- |
-| 🚀 SaaS & Business Applications | Multi-role platforms, customer portals and operational systems |
-| 📊 Dashboards & Admin Panels | Business management, reporting and administrative interfaces |
-| 📅 Booking & Appointment Systems | Reservations, fare quotations and service scheduling |
-| 🛒 E-commerce & Payments | Product catalogues, checkout, subscriptions and invoicing |
-| 🔐 Authentication & Access Control | Authentication, account recovery and role-based permissions |
-| 🔌 APIs & Integrations | Maps, address search, webhooks and third-party services |
-| 🤖 AI & Automation | Image classification, AI assistants and automated business tasks |
-| 📱 Web & Mobile Applications | Responsive and cross-device application experiences |
-| ☁️ Cloud Software & Deployments | Application hosting, storage and CI/CD pipelines |
-| 🌐 Business Websites | Corporate websites, service directories and digital platforms |
-| ⚡ Energy & Analytics Platforms | Consumption monitoring, forecasting and intelligent billing |
-| 👁️ Intelligent Data Extraction | OCR, document processing and automated data capture |
-| 🛡️ Application Modernisation | Security improvements, maintenance and production reliability |
-| 🏢 HR & Business Operations | Digital onboarding and administrative workflows |
+**Stack:** React • Node.js • MongoDB • AI • Machine Learning • Mobile Technologies
 
 ---
 
 <a name="studio"></a>
 
-## 🏢 NUSTFORGE
+## 🏢 NUSTFORGE — Software Engineering Studio
 
 <p align="center">
-  <a href="https://www.nustforge.com">
+  <a href="https://www.nustforge.com/">
     <img src="https://www.nustforge.com/api/og?v=github-org" alt="NUSTFORGE — Software Engineering Studio" width="100%" />
   </a>
 </p>
 
-**NUSTFORGE** is my independent software engineering studio specialising in modern web development, SaaS platforms, enterprise applications, artificial intelligence and custom business software.
+I founded **NUSTFORGE** as an independent software engineering studio focused on building modern, scalable and reliable digital solutions for businesses worldwide.
 
-Built upon my personal engineering experience, NUSTFORGE focuses on practical software solutions that address real business challenges.
+Built upon my personal engineering experience, NUSTFORGE specialises in full-stack development, SaaS platforms, enterprise applications, artificial intelligence, automation and custom business software.
 
-I work directly with clients to understand how their businesses operate and develop solutions that improve customer experiences, simplify administrative work and support long-term growth.
+As founder, I focus on technical strategy, software architecture, hands-on development, client collaboration, quality assurance and practical software delivery.
 
-### What I Work On
+### Core Services
 
-- 🚀 SaaS platforms and custom business software
-- 📊 Dashboards, admin panels and customer portals
-- 📅 Booking, reservation and appointment systems
-- 💳 Payment processing and subscription billing
-- 🔐 Authentication and role-based applications
-- 🔌 API integrations and business workflows
-- 🤖 AI-powered applications and automation
-- 🌐 High-performance business websites
-- 📱 Responsive web and mobile applications
-- 🛡️ Application maintenance and modernisation
+| Software Engineering | Business Solutions |
+| --- | --- |
+| Full-stack web development | SaaS and enterprise applications |
+| Artificial intelligence | Business process automation |
+| Cloud infrastructure | Booking and reservation systems |
+| API development and integrations | E-commerce and payment systems |
+| Application modernisation | Dashboards and customer portals |
+| Security and quality assurance | Custom business software |
+| Performance and technical SEO | Technical consulting |
 
-### Engineering Focus
-
-- Full-stack application development.
-- Scalable and maintainable application architecture.
-- PostgreSQL and database-driven systems.
-- Third-party API integrations.
-- Payment gateways and subscription systems.
-- Cloud deployment and production infrastructure.
-- Responsive UI/UX implementation.
-- Accessibility and performance optimisation.
-- Technical SEO and search visibility.
-- Automated testing and quality assurance.
-- Application security and data integrity.
-- Production troubleshooting and release management.
-- Technical documentation and engineering handovers.
-
-<a href="https://www.nustforge.com">
+<a href="https://www.nustforge.com/">
   <img src="https://img.shields.io/badge/NUSTFORGE-Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NUSTFORGE Website" />
 </a>
 <a href="https://github.com/nustforge">
   <img src="https://img.shields.io/badge/NUSTFORGE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="NUSTFORGE GitHub" />
-</a>
-
----
-
-<a name="guide"></a>
-
-## 📚 Open-Source Engineering Resource
-
-### 🧭 Modern Web Development Guide
-
-I maintain the [Modern Web Development Guide](https://github.com/Harrisbaig7/modern-web-development-guide) as a practical, evolving reference for developers building modern web applications, SaaS products and AI-powered systems.
-
-It covers practical engineering decisions throughout the software development lifecycle.
-
-### Topics Covered
-
-- Modern frontend architecture
-- React, Next.js and TypeScript
-- Backend engineering and API design
-- SaaS architecture and system design
-- Artificial intelligence and AI integrations
-- Database design and optimisation
-- Authentication and application security
-- Payments, subscriptions and webhooks
-- Performance engineering
-- Cloud infrastructure and deployment
-- Testing, debugging and observability
-- Git, code review and development workflows
-
-**Focus Areas**
-
-Practical Engineering • Production Systems • SaaS • AI • Security • Cloud
-
-<a href="https://github.com/Harrisbaig7/modern-web-development-guide">
-  <img src="https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="View Modern Web Development Guide" />
 </a>
 
 ---
@@ -507,14 +438,7 @@ Practical Engineering • Production Systems • SaaS • AI • Security • Cl
   <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxt,ts,tailwind,bootstrap,materialui" alt="Frontend technologies" />
 </p>
 
-- React.js and Next.js
-- JavaScript and TypeScript
-- Vue.js and Nuxt.js
-- Tailwind CSS
-- Bootstrap and Material UI
-- Responsive UI/UX implementation
-- Component-based architecture
-- Accessibility and frontend performance
+React.js • Next.js • JavaScript • TypeScript • Vue.js • Nuxt.js • Tailwind CSS • Bootstrap • Material UI
 
 ### Backend Development
 
@@ -522,15 +446,7 @@ Practical Engineering • Production Systems • SaaS • AI • Security • Cl
   <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,django" alt="Backend technologies" />
 </p>
 
-- Node.js and Express.js
-- NestJS
-- Laravel
-- Django
-- REST API development
-- Authentication and authorisation
-- Business logic implementation
-- Third-party service integrations
-- Backend troubleshooting and application maintenance
+Node.js • Express.js • NestJS • Laravel • Django • REST APIs • Authentication • Business Logic
 
 ### Databases & Data Engineering
 
@@ -538,16 +454,7 @@ Practical Engineering • Production Systems • SaaS • AI • Security • Cl
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,supabase,prisma" alt="Database technologies" />
 </p>
 
-- PostgreSQL
-- Prisma ORM
-- MongoDB
-- MySQL
-- Firebase
-- Supabase
-- Relational database design
-- Data modelling and query optimisation
-- Database migrations and data integrity
-- User-specific data isolation
+PostgreSQL • MongoDB • MySQL • Firebase • Supabase • Prisma ORM • Data Modelling • Query Optimisation
 
 ### Cloud & DevOps
 
@@ -555,16 +462,7 @@ Practical Engineering • Production Systems • SaaS • AI • Security • Cl
   <img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github" alt="Cloud and DevOps technologies" />
 </p>
 
-- Amazon Web Services
-- AWS S3
-- Docker
-- Vercel
-- Git and GitHub
-- CI/CD workflows
-- Cloud application deployment
-- Production infrastructure management
-- Environment configuration
-- Release management and deployment validation
+AWS • AWS S3 • Docker • Vercel • Git • GitHub • CI/CD • Cloud Deployment • Release Management
 
 ### AI & Automation
 
@@ -572,93 +470,76 @@ Practical Engineering • Production Systems • SaaS • AI • Security • Cl
   <img src="https://skillicons.dev/icons?i=python" alt="Python" />
 </p>
 
-- 🤖 AI chatbots and intelligent assistants
-- 🧠 AI API integration
-- 👁️ Image classification and real-time detection
-- ✨ Prompt engineering
-- ⚙️ Workflow and business automation
-- 🐍 Python automation
-- 🔌 AI-powered application integrations
-- 📄 OCR and intelligent document processing
-- 📈 Data analytics and predictive forecasting
+AI Assistants • AI API Integrations • Image Classification • Real-Time Detection • OCR • Python Automation • Prompt Engineering • Predictive Forecasting • Workflow Automation
 
 ### Payments & Integrations
 
-- 💳 Stripe and payment gateway integrations
-- 💰 PayPal payment workflows
-- 🔄 Subscription and billing systems
-- 📅 Booking and reservation integrations
-- 📍 Google Maps and Places integrations
-- 🔌 REST APIs and third-party integrations
-- 🪝 Webhooks and event processing
-- 📧 Email service integrations
+Stripe • PayPal • Subscription Billing • Google Maps • Google Places • REST APIs • Webhooks • Email Service Integrations
 
-### Software Engineering
-
-- 🏢 SaaS application development
-- 🔐 Authentication and role-based access control
-- 📊 Business and administration dashboards
-- 🛒 E-commerce systems
-- 📱 Web and mobile applications
-- 🎨 Responsive UI/UX implementation
-- 🚀 Performance optimisation
-- ♿ Web accessibility
-- 🔍 SEO and technical SEO
-- 🧩 System design and software architecture
-- 🧪 Automated testing and regression prevention
-- 🛡️ Software security auditing and vulnerability remediation
-- ⚙️ Production troubleshooting and root cause analysis
-- ☁️ Release management and production deployments
-- 🗄️ Database migrations and data integrity
-- 📲 Progressive Web Applications and offline-capable systems
-- 🔄 Existing application maintenance and modernisation
-- 🏗️ Technical consulting and software architecture
-
-### Development & Collaboration Tools
+### Development & Collaboration
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,aws,vercel" alt="Development and collaboration tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,aws,vercel" alt="Development tools" />
 </p>
 
-- 🧪 API testing and debugging with Postman
-- 🐛 Troubleshooting and root cause analysis
-- ✅ Testing and quality assurance
-- 🔄 CI/CD and deployment workflows
-- 📋 Project and task management
-- 🤝 Team collaboration and code reviews
-- 🌿 Git branching and version control
-- 📝 Technical documentation
-- 📊 Jira-based development workflows
-- 🔍 Automated regression testing
-- 🚀 Production release validation
+Git • GitHub • VS Code • Postman • Docker • Jira • Code Reviews • Technical Documentation • Automated Testing
 
 ---
 
-## 🏗️ Engineering Focus
+## 🏗️ Engineering Capabilities
 
-I approach software development by understanding how a business operates, identifying the technical requirements and building systems that remain reliable as the product evolves.
+I approach software engineering by understanding business requirements, designing maintainable systems and protecting application reliability throughout the development lifecycle.
 
-| Engineering Practice | My Approach |
+| Engineering Area | Capabilities |
 | --- | --- |
-| Business Requirements | Translate operational requirements into testable software features. |
-| SaaS Architecture | Design applications supporting multiple roles and business processes. |
-| System Design | Establish clear boundaries between interfaces, services and data. |
-| Database Engineering | Model relationships and maintain data integrity. |
-| Operational Workflows | Account for business processes, dependencies and failure scenarios. |
-| Payments | Handle billing states, payment failures and subscription changes. |
-| Booking Systems | Maintain consistent reservation details throughout the customer journey. |
-| Dashboards | Present relevant information for operational decision-making. |
-| API Integrations | Define data contracts, validation and error handling. |
-| AI & Automation | Apply intelligent technologies to practical business requirements. |
-| Cloud Delivery | Prepare, test and verify application deployments. |
-| Quality Assurance | Protect existing functionality through automated and manual testing. |
-| User Experience | Improve usability, performance, accessibility and responsiveness. |
-| Technical SEO | Improve website structure, discoverability and search visibility. |
-| Application Security | Identify vulnerabilities and strengthen access controls and data protection. |
-| Production Reliability | Investigate application failures and implement maintainable solutions. |
-| Data Analytics | Transform operational data into useful insights and forecasts. |
-| Application Maintenance | Improve existing systems while protecting established business functionality. |
-| Technical Documentation | Document architecture, implementation decisions and operational workflows. |
+| SaaS & System Architecture | Multi-role platforms, scalable architecture and business workflows |
+| Full-Stack Development | Responsive interfaces, backend services and business logic |
+| Database Engineering | Data modelling, migrations, query optimisation and data integrity |
+| Authentication & Security | Access control, user isolation and vulnerability remediation |
+| Payments & Booking | Payment gateways, subscriptions, reservations and billing workflows |
+| AI & Automation | Intelligent integrations, OCR, classification and workflow automation |
+| Energy & Analytics | Consumption monitoring, forecasting and billing engines |
+| Cloud & DevOps | Infrastructure, environment configuration, CI/CD and deployments |
+| Quality Assurance | Automated testing, regression prevention and release validation |
+| User Experience | Responsive design, accessibility, performance and usability |
+| Application Modernisation | Existing system improvements, maintenance and troubleshooting |
+| Technical SEO | Website structure, discoverability and search visibility |
+| Mobile & Offline Systems | Progressive web applications and offline-capable workflows |
+| Engineering Collaboration | Code reviews, Jira workflows and technical documentation |
+
+---
+
+<a name="guide"></a>
+
+## 📚 Open-Source Engineering Resource
+
+### 🧭 Modern Web Development Guide
+
+I maintain the [Modern Web Development Guide](https://github.com/Harrisbaig7/modern-web-development-guide) as a practical, evolving reference for developers building modern web applications, SaaS products and AI-powered systems.
+
+<details>
+<summary><strong>Explore Topics</strong></summary>
+
+<br/>
+
+- Modern frontend architecture.
+- React, Next.js and TypeScript.
+- Backend engineering and API design.
+- SaaS architecture and system design.
+- Artificial intelligence and AI integrations.
+- Database design and optimisation.
+- Authentication and application security.
+- Payments, subscriptions and webhooks.
+- Performance engineering.
+- Cloud infrastructure and deployment.
+- Testing, debugging and observability.
+- Git, code review and development workflows.
+
+</details>
+
+<a href="https://github.com/Harrisbaig7/modern-web-development-guide">
+  <img src="https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github&logoColor=white" alt="Modern Web Development Guide" />
+</a>
 
 ---
 
@@ -689,9 +570,7 @@ I approach software development by understanding how a business operates, identi
   />
 </p>
 
----
-
-## 📈 Contribution Analytics
+### 📈 Contribution Analytics
 
 <p align="center">
   <a href="https://github.com/Harrisbaig7">
@@ -703,9 +582,7 @@ I approach software development by understanding how a business operates, identi
   </a>
 </p>
 
----
-
-## 🐍 Contribution Activity
+### 🐍 Contribution Activity
 
 <div align="center">
 
@@ -735,21 +612,12 @@ I approach software development by understanding how a business operates, identi
 
 ## 🎯 Currently Focused On
 
-- 🚀 Building and scaling production-ready SaaS platforms.
-- 🤖 Developing practical AI-powered applications and automation systems.
-- 🏢 Creating business software around real operational requirements.
-- 🚖 Improving transportation, airport transfer and booking experiences.
-- ⚡ Developing intelligent energy monitoring and billing solutions.
-- ☁️ Strengthening cloud architecture, deployment and infrastructure.
-- 🧩 Designing scalable and maintainable full-stack systems.
-- 🛡️ Improving application security and production reliability.
-- 🔄 Maintaining and enhancing existing commercial software platforms.
-- 📲 Building offline-capable and mobile-friendly applications.
-- ♿ Improving accessibility, responsiveness and application performance.
-- 🌍 Collaborating with international clients and development teams.
-- 📚 Exploring modern technologies and sharing engineering knowledge through open-source resources.
-- 🏢 Growing NUSTFORGE as an independent software engineering studio.
-- 🤝 Exploring international engineering partnerships and software development opportunities.
+- 🚀 Building and scaling SaaS platforms and enterprise business applications.
+- 🤖 Developing AI-powered solutions, intelligent automation and energy analytics.
+- 🛡️ Strengthening application security, cloud architecture and production reliability.
+- 🔄 Maintaining and improving commercial software platforms and customer experiences.
+- 🌍 Growing NUSTFORGE and exploring international engineering partnerships.
+- 📚 Continuous learning and contributing to open-source engineering resources.
 
 ---
 
@@ -757,11 +625,9 @@ I approach software development by understanding how a business operates, identi
 
 ## 🤝 Let's Connect
 
-I'm always open to discussing software engineering, SaaS products, AI automation, enterprise applications and potential collaborations.
+I'm open to software engineering opportunities, international collaborations, SaaS development, AI automation and custom business software projects.
 
-If you're building a product, improving an existing platform or exploring opportunities for business automation, I'd be happy to connect.
-
-I'm particularly interested in collaborating with businesses, engineering teams and founders who value practical software solutions, maintainable architecture and long-term product development.
+I enjoy working with businesses, engineering teams and founders who value practical solutions, maintainable architecture and long-term product development.
 
 <p align="center">
   <a href="mailto:baigharris77@gmail.com">
@@ -776,7 +642,7 @@ I'm particularly interested in collaborating with businesses, engineering teams 
   <a href="https://harris-baig-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.nustforge.com">
+  <a href="https://www.nustforge.com/">
     <img src="https://img.shields.io/badge/NUSTFORGE-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NUSTFORGE" />
   </a>
 </p>
